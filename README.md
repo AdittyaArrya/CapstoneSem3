@@ -1,3 +1,10 @@
+LOGIN
+<img width="1710" height="986" alt="Screenshot 2026-12-05 at 1 57 47 PM" src="https://github.com/user-attachments/assets/c1f42a0e-a189-4008-a550-db6e028988cc" />
+
+DASHBOARD
+<img width="1710" height="986" alt="Screenshot 2026-12-05 at 1 58 27 PM" src="https://github.com/user-attachments/assets/64cab9ad-9708-43ba-a299-af32a3a673d3" />
+
+
 # FinTrack — Personal Finance & Expense Management System
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application designed to track user income and expenses, monitor category spending using interactive analytics, and maintain monthly budget goals with active threshold alerts.
